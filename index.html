@@ -7,6 +7,13 @@
 <meta property="og:title" content="إبراهيم أحمد | مطوّر مواقع وأنظمة ويب">
 <meta property="og:description" content="حلول رقمية تليق بطموحك: مواقع وأنظمة ومنصات سحابية بهوية عربية راقية. عمل حر موثّق.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://ibrahimahmed.sa/">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:image" content="https://ibrahimahmed.sa/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="إبراهيم أحمد، مطوّر مواقع وأنظمة ويب">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b0e1a">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20width%3D%2264%22%20height%3D%2264%22%20role%3D%22img%22%20aria-label%3D%22%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85%20%D8%A3%D8%AD%D9%85%D8%AF%22%3E%20%20%3Cdefs%3E%3ClinearGradient%20id%3D%22iaMark%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%234d7cff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%232546c9%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%20%20%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22url%28%23iaMark%29%22%2F%3E%20%20%3Cg%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%20%20%20%20%3Cpath%20d%3D%22M15%2022%20L8%2032%20L15%2042%20M49%2022%20L56%2032%20L49%2042%22%20stroke%3D%22%23ffb547%22%20stroke-width%3D%224.5%22%2F%3E%20%20%20%20%3Cpath%20d%3D%22M22%2020.5%20V43.5%20M29%2043.5%20L36%2020.5%20L43%2043.5%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%225%22%2F%3E%20%20%3C%2Fg%3E%3C%2Fsvg%3E">
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
@@ -286,6 +293,45 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .g-phones{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 @media (max-width:900px){.g-row{grid-template-columns:1fr}.g-phones{max-width:420px}}
 @media (max-width:600px){.g-main>.sh:first-child{width:100%}.g-main{padding-bottom:0}.g-main .ph.float{position:static;width:60%;margin:16px auto 0}.g-main .ph.float figcaption{display:block}}
+
+/* stats */
+.stats{border-top:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding-block:36px}
+.stats .wrap>div{min-width:0;padding-inline:24px}
+.stats .wrap>div:first-child{padding-inline-start:16px}
+.stats .wrap>div+div{border-inline-start:1px solid var(--line)}
+.stats b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(2.2rem,4.5vw,3.2rem);line-height:1.2;color:var(--accent);font-variant-numeric:tabular-nums}
+.stats span{color:var(--muted);font-size:.92rem;line-height:1.6;display:block}
+@media (max-width:760px){.stats .wrap{grid-template-columns:1fr 1fr;gap:26px 0}.stats .wrap>div{padding-inline:16px}.stats .wrap>div:nth-child(odd){border-inline-start:0;padding-inline-start:0}}
+
+/* collapsible project details + faq */
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.more summary{display:flex;align-items:center;justify-content:center;gap:10px;border:1px solid var(--line);border-radius:12px;padding:12px 20px;font-weight:600;background:var(--bg)}
+.more summary:hover{border-color:var(--accent)}
+.more summary::after,.faq summary::after{content:"";width:9px;height:9px;flex:none;border:solid var(--accent);border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);transition:transform .25s}
+.more[open] summary::after,.faq details[open] summary::after{transform:translateY(2px) rotate(-135deg)}
+.more .x,.more[open] .o{display:none}
+.more[open] .x{display:inline}
+.more-in{display:flex;flex-direction:column;gap:32px;padding-top:32px}
+.more[open] .more-in,.faq details[open] p{animation:rise .4s both}
+.faq{border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow:hidden}
+.faq details+details{border-top:1px solid var(--line)}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 24px;font-weight:600;font-size:1.04rem}
+.faq summary:focus-visible{outline-offset:-3px}
+.faq p{margin:0;padding:0 24px 20px;color:var(--muted);max-width:46em}
+
+/* floating whatsapp */
+.wa{position:fixed;z-index:8;inset-inline-end:max(16px,env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;background:#0b7a43;color:#fff;font-weight:600;text-decoration:none;box-shadow:0 14px 30px -12px rgba(6,60,34,.7);transition:opacity .25s,transform .25s,visibility .25s}
+.wa.off{opacity:0;visibility:hidden;transform:translateY(12px)}
+@media (max-width:640px){.wa{padding:14px}.wa span{display:none}}
+footer{padding-bottom:88px}
+
+/* reveal on scroll (class added by script only) */
+.rv{opacity:0;transform:translateY(22px)}
+.rv.in{opacity:1;transform:none;transition:opacity .65s cubic-bezier(.2,.7,.2,1),transform .65s cubic-bezier(.2,.7,.2,1)}
+@media print{.rv{opacity:1;transform:none}.wa{display:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -306,6 +352,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <a href="#work">الأعمال</a>
       <a href="#process">طريقة العمل</a>
       <a href="#about">من أنا</a>
+      <a href="#faq">الأسئلة</a>
       <a href="#contact">تواصل</a>
     </nav>
     <a class="btn primary" href="#contact" style="padding:8px 16px">اطلب مشروعك</a>
@@ -329,6 +376,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <div class="portrait">
         <div class="frame"><img src="images/me.jpg" alt="إبراهيم أحمد" width="400" height="400"></div>
       </div>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="أرقام">
+    <div class="wrap">
+      <div><b data-n="3">3</b><span>مشاريع تعمل الآن على الإنترنت</span></div>
+      <div><b data-n="2">2</b><span>من المنصات السحابية بنيتها من الصفر</span></div>
+      <div><b data-n="52">52</b><span>مؤشراً مدرسياً تتابعها منصة مراتب</span></div>
+      <div><b data-n="1">1</b><span>يوم عمل للرد على رسالتك</span></div>
     </div>
   </section>
 
@@ -408,11 +464,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           </div>
           <a class="btn primary" href="https://kader.plus" target="_blank" rel="noopener">زيارة المنصة ↗</a>
         </div>
-        <div class="story">
-          <div class="st"><span class="k">المشكلة</span><p>الجمعيات تدير موظفيها وحضورهم واجتماعاتها ومستنداتها بين ملفات وأوراق ومجموعات واتساب متفرقة، فتضيع المتابعة ويصعب ضبط الحوكمة.</p></div>
-          <div class="st"><span class="k">الحل</span><p>منصة واحدة، لكل جمعية حساب مستقل ببياناتها، تجمع الموارد البشرية والحضور والمهام والاجتماعات والحوكمة واعتماد المستندات، مع تطبيق جوال للموظفين.</p></div>
-          <div class="st"><span class="k">النتيجة</span><p>منصة تعمل اليوم على kader.plus، تدير منها الجمعية شؤونها كاملة من مكان واحد بدل الأدوات المتفرقة.</p></div>
-        </div>
         <div class="gallery">
           <div class="g-main">
             <figure class="sh">
@@ -424,6 +475,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
             <figcaption>تسجيل الحضور من الجوال</figcaption>
           </figure>
           </div>
+        </div>
+        <details class="more">
+          <summary><span class="o">تفاصيل المشروع<span class="vh"> كادر بلس</span></span><span class="x">إخفاء التفاصيل</span></summary>
+          <div class="more-in">
+        <div class="story">
+          <div class="st"><span class="k">المشكلة</span><p>الجمعيات تدير موظفيها وحضورهم واجتماعاتها ومستنداتها بين ملفات وأوراق ومجموعات واتساب متفرقة، فتضيع المتابعة ويصعب ضبط الحوكمة.</p></div>
+          <div class="st"><span class="k">الحل</span><p>منصة واحدة، لكل جمعية حساب مستقل ببياناتها، تجمع الموارد البشرية والحضور والمهام والاجتماعات والحوكمة واعتماد المستندات، مع تطبيق جوال للموظفين.</p></div>
+          <div class="st"><span class="k">النتيجة</span><p>منصة تعمل اليوم على kader.plus، تدير منها الجمعية شؤونها كاملة من مكان واحد بدل الأدوات المتفرقة.</p></div>
+        </div>
+        <div class="gallery">
           <div class="g-row">
             <figure class="sh">
             <div class="browser"><div class="bbar"><i></i><i></i><i></i><span>kader.plus</span></div><img src="images/gov.jpg" alt="مركز الحوكمة والامتثال الرقمي" width="1400" height="615" loading="lazy"></div>
@@ -441,6 +502,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
             </div>
           </div>
         </div>
+          </div>
+        </details>
       </article>
       <article class="case" id="marateb">
         <div class="case-top">
@@ -451,6 +514,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           </div>
           <a class="btn primary" href="https://maratebapp.com" target="_blank" rel="noopener">زيارة المنصة ↗</a>
         </div>
+        <div class="gallery">
+          <div class="g-main">
+            <figure class="sh">
+            <div class="browser"><div class="bbar"><i></i><i></i><i></i></div><img src="images/marateb-dash.jpg" alt="لوحة مؤشرات المدير" width="1400" height="690" loading="lazy"></div>
+            <figcaption>لوحة مؤشرات المدير</figcaption>
+          </figure>
+            <figure class="sh ph float">
+            <div class="phone"><img src="images/marateb-mobile.jpg" alt="المنصة على الجوال" width="420" height="754" loading="lazy"></div>
+            <figcaption>المنصة على الجوال</figcaption>
+          </figure>
+          </div>
+        </div>
+        <details class="more">
+          <summary><span class="o">تفاصيل المشروع<span class="vh"> مراتب</span></span><span class="x">إخفاء التفاصيل</span></summary>
+          <div class="more-in">
         <div class="story">
           <div class="st"><span class="k">المشكلة</span><p>شواهد التقويم المدرسي ومهامه وجداوله واختباراته موزّعة بين ملفات وأوراق ومجموعات واتساب، فيصعب على المدير أن يعرف جاهزية مدرسته.</p></div>
           <div class="st"><span class="k">الحل</span><p>منصة واحدة مبنية على الدليل الإجرائي للتقويم المدرسي الذاتي، توزّع المهام وتجمع الشواهد وتعتمدها، ومعها الجدول والاختبارات وتحليل الدرجات والتطوير المهني، وصلاحيات لكل دور.</p></div>
@@ -465,21 +543,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <div class="mod"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg>التطوير المهني والشهادات</div>
         </div>
         <div class="gallery">
-          <div class="g-main">
-            <figure class="sh">
-            <div class="browser"><div class="bbar"><i></i><i></i><i></i></div><img src="images/marateb-dash.jpg" alt="لوحة مؤشرات المدير" width="1400" height="690" loading="lazy"></div>
-            <figcaption>لوحة مؤشرات المدير</figcaption>
-          </figure>
-            <figure class="sh ph float">
-            <div class="phone"><img src="images/marateb-mobile.jpg" alt="المنصة على الجوال" width="420" height="754" loading="lazy"></div>
-            <figcaption>المنصة على الجوال</figcaption>
-          </figure>
-          </div>
           <figure class="sh">
             <div class="browser"><div class="bbar"><i></i><i></i><i></i></div><img src="images/marateb-map.jpg" alt="خريطة الشواهد لكل مؤشر" width="1400" height="690" loading="lazy"></div>
             <figcaption>خريطة الشواهد لكل مؤشر</figcaption>
           </figure>
         </div>
+          </div>
+        </details>
       </article>
       <article class="case">
         <div class="case-top">
@@ -491,6 +561,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           </div>
           <a class="btn primary" href="https://taameer.org.sa" target="_blank" rel="noopener">زيارة الموقع ↗</a>
         </div>
+        <div class="gallery">
+          <div class="g-main">
+            <figure class="sh">
+            <div class="browser"><div class="bbar"><i></i><i></i><i></i></div><img src="images/taameer-home.jpg" alt="الصفحة الرئيسية لموقع جمعية تعمير" width="1400" height="694" loading="lazy"></div>
+            <figcaption>الصفحة الرئيسية للموقع</figcaption>
+          </figure>
+            <figure class="sh ph float">
+            <div class="phone"><img src="images/taameer-mobile.jpg" alt="الموقع على الجوال" width="420" height="651" loading="lazy"></div>
+            <figcaption>الموقع على الجوال</figcaption>
+          </figure>
+          </div>
+        </div>
+        <details class="more">
+          <summary><span class="o">تفاصيل المشروع<span class="vh"> جمعية تعمير</span></span><span class="x">إخفاء التفاصيل</span></summary>
+          <div class="more-in">
         <div class="story">
           <div class="st"><span class="k">المطلوب</span><p>موقع رسمي يعرّف بالجمعية ومشاريعها، ويستقبل التبرعات إلكترونياً، وتدير الجمعية محتواه بنفسها.</p></div>
           <div class="st"><span class="k">الحل</span><p>موقع مبرمج خصيصاً بلغة PHP وقاعدة MySQL، فيه لوحة تحكم ومتجر تبرعات مربوط ببوابة ميسّر وبرنامج محاسبي.</p></div>
@@ -505,21 +590,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <div class="mod"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5V21h16"/></svg>رفع وتشغيل وأدلة استخدام</div>
         </div>
         <div class="gallery">
-          <div class="g-main">
-            <figure class="sh">
-            <div class="browser"><div class="bbar"><i></i><i></i><i></i></div><img src="images/taameer-home.jpg" alt="الصفحة الرئيسية لموقع جمعية تعمير" width="1400" height="694" loading="lazy"></div>
-            <figcaption>الصفحة الرئيسية للموقع</figcaption>
-          </figure>
-            <figure class="sh ph float">
-            <div class="phone"><img src="images/taameer-mobile.jpg" alt="الموقع على الجوال" width="420" height="651" loading="lazy"></div>
-            <figcaption>الموقع على الجوال</figcaption>
-          </figure>
-          </div>
           <figure class="sh">
             <div class="browser"><div class="bbar"><i></i><i></i><i></i></div><img src="images/taameer-accounting.jpg" alt="البرنامج المحاسبي في لوحة التحكم" width="1400" height="688" loading="lazy"></div>
             <figcaption>لوحة التحكم: البرنامج المحاسبي</figcaption>
           </figure>
         </div>
+          </div>
+        </details>
       </article>
       <div class="soon"><span style="color:var(--accent-2);font-weight:600">قريباً</span>مشاريع جديدة قيد التنفيذ، تُضاف هنا قريباً.</div>
     </div>
@@ -557,7 +634,24 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     </div>
   </section>
 
-  <section class="block" id="contact">
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">قبل أن تسأل</span>
+        <h2>الأسئلة الشائعة</h2>
+      </div>
+      <div class="faq">
+        <details><summary>كم يأخذ تنفيذ المشروع؟</summary><p>تختلف المدة حسب عدد الصفحات والمزايا المطلوبة. بعد جلسة الفكرة أكتب لك المدة في عرض السعر قبل أن نبدأ.</p></details>
+        <details><summary>كيف يكون السعر والدفع؟</summary><p>يصلك عرض مكتوب بالنطاق والسعر والمدة، وبعد موافقتك نوقّع عقداً نظامياً عبر وثيقة العمل الحر توضَّح فيه طريقة الدفع.</p></details>
+        <details><summary>هل أقدر أعدّل محتوى الموقع بنفسي؟</summary><p>نعم، تستلم لوحة تحكم تضيف منها الأخبار والصور والصفحات بدون مبرمج، وأدرّبك عليها عند الإطلاق.</p></details>
+        <details><summary>ماذا عن الاستضافة والدومين؟</summary><p>أساعدك في اختيار الاستضافة المناسبة وربط الدومين، وأتولّى رفع الموقع وتشغيله.</p></details>
+        <details><summary>هل فيه دعم بعد التسليم؟</summary><p>نعم، أتابع معك بعد الإطلاق، ونحدد نطاق الدعم والتعديلات في العقد حتى يكون واضحاً للطرفين.</p></details>
+        <details><summary>عندي موقع قائم، هل تطوّره؟</summary><p>نعم، أضيف له مزايا جديدة أو أصلح أعطاله أو أحدّث تصميمه أو أنقله إلى استضافة أفضل. أرسل لي الرابط وأطّلع عليه.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block band" id="contact">
     <div class="wrap">
       <div class="head">
         <span class="eyebrow">ابدأ الآن</span>
@@ -608,6 +702,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </footer>
 
+<a class="wa" href="https://wa.me/966591055886" target="_blank" rel="noopener" aria-label="تواصل معي عبر واتساب"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 7.9L3 21l1.2-4.4A9 9 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4"/></svg><span>واتساب</span></a>
+
 <script>
 const WA_NUMBER = "966591055886";
 document.querySelectorAll(".copy").forEach(b=>{
@@ -627,6 +723,25 @@ document.getElementById("contactForm").addEventListener("submit",e=>{
   const a=document.createElement("a");a.href=`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`;a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();
   out.style.color="var(--ok)";out.textContent="فتحنا لك واتساب بالرسالة جاهزة.";
 });
+
+const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+if("IntersectionObserver" in window){
+  const wa=document.querySelector(".wa");
+  new IntersectionObserver(e=>wa.classList.toggle("off",e[0].isIntersecting),{rootMargin:"0px 0px -20% 0px"}).observe(document.getElementById("contact"));
+  if(!calm){
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});
+    document.querySelectorAll(".head,.services,.case,.steps li,.about-q,.about-t,.faq,.contact").forEach(el=>{
+      if(el.getBoundingClientRect().top>innerHeight){el.classList.add("rv");io.observe(el)}
+    });
+    const cio=new IntersectionObserver(es=>es.forEach(e=>{
+      if(!e.isIntersecting)return;cio.unobserve(e.target);
+      const n=+e.target.dataset.n,t0=performance.now(),d=n>9?1300:700;
+      const f=t=>{const p=Math.max(0,Math.min(1,(t-t0)/d));e.target.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};
+      requestAnimationFrame(f);
+    }),{threshold:.6});
+    document.querySelectorAll("[data-n]").forEach(el=>cio.observe(el));
+  }
+}
 </script>
 
 </body>
