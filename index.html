@@ -197,17 +197,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .portrait::before{content:"";position:absolute;inset:-6% -6% 6% 6%;border-radius:36px;background:var(--accent);transform:rotate(-5deg);opacity:.9}
 .frame{position:relative;border-radius:32px;overflow:hidden;border:6px solid var(--surface);box-shadow:0 40px 80px -40px color-mix(in srgb,var(--accent) 70%,transparent)}
 .frame img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
-.chip{position:absolute;display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 14px;box-shadow:0 18px 40px -20px rgba(0,0,0,.45);line-height:1.4;white-space:nowrap}
-.chip b{display:block;font-size:.92rem}
-.chip small{color:var(--muted);font-size:.78rem}
-.chip.c1{inset-inline-end:-28px;top:18%;animation:rise .6s 1s both}
-.chip.c2{inset-inline-start:-28px;bottom:10%;animation:rise .6s 1.15s both}
 .tick{flex:none;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent)}
 .rise{animation:rise .7s calc(var(--d,0)*.09s + .05s) cubic-bezier(.2,.7,.2,1) both}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @keyframes pop{from{opacity:0;transform:scale(.94) rotate(2deg)}to{opacity:1;transform:none}}
 @keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-@media (max-width:860px){.hero .wrap{grid-template-columns:1fr!important;gap:56px!important;padding-block:40px 64px!important}.portrait{max-width:320px}.chip.c1{inset-inline-end:-12px}.chip.c2{inset-inline-start:-12px}}
+@media (max-width:860px){.hero .wrap{grid-template-columns:1fr!important;gap:56px!important;padding-block:40px 64px!important}.portrait{max-width:320px}}
 
 /* gets strip */
 .gets{border-top:1px solid var(--line);background:var(--surface)}
@@ -266,7 +261,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .portrait::before{inset:0!important;transform:translate(-22px,22px)!important;background:transparent!important;border:2px solid var(--accent);border-radius:32px!important;opacity:.7!important}
 .portrait::after{content:"";position:absolute;width:120px;height:120px;inset-inline-start:-46px;top:-36px;z-index:-1;background-image:radial-gradient(var(--accent) 1.6px,transparent 1.8px);background-size:14px 14px;opacity:.55}
 .frame{border:0!important;border-radius:32px;box-shadow:0 50px 90px -40px color-mix(in srgb,var(--accent) 75%,transparent),0 0 0 1px var(--line)!important}
-.chip{backdrop-filter:blur(10px);background:color-mix(in srgb,var(--surface) 88%,transparent)!important}
 .gets .wrap{grid-template-columns:1fr!important;gap:18px!important;padding-block:30px!important}
 .gets-h{font-size:.95rem!important;color:var(--accent-2)}
 @media (max-width:860px){.portrait::before{transform:translate(-14px,14px)!important}.portrait::after{inset-inline-start:-20px}.hero::after{width:380px;height:380px}}
@@ -334,8 +328,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       </div>
       <div class="portrait">
         <div class="frame"><img src="images/me.jpg" alt="إبراهيم أحمد" width="400" height="400"></div>
-        <div class="chip c1"><span class="dot"></span><div><b>كادر بلس</b><small>منصة مباشرة الآن</small></div></div>
-        <div class="chip c2"><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span><div><b>عمل حر موثّق</b><small>وزارة الموارد البشرية</small></div></div>
       </div>
     </div>
   </section>
